@@ -41,17 +41,17 @@
 | EP01-S04-05 | 11 | 參考圖 | 江祈璟-sheet、厲若楓-sheet（女版）、玩家-sheet（机遙）、青嵐河谷-sheet（待出圖） | 江祈璟沒接話，蹲到河邊；他身旁的岸邊是一片乾枯發… |
 | EP01-S04-06 | 7 | 參考圖 | 江祈璟-sheet、阿黎-sheet（待出圖）、青嵐河谷-sheet（待出圖） | 短暫沉默，河水照常往下游流，水聲如常… |
 | EP01-S04-07 | 7 | 參考圖 | 厲若楓-sheet（女版）、阿黎-sheet（待出圖）、玩家-sheet（机遙）、青嵐河谷-sheet（待出圖） | 遠處一聲狼嚎，拖到一半出現短暫的失真；所有人同時… |
-| EP01-S04-08 | 8 | 參考圖 | 聞人澈-sheet、齊衡烈-sheet、青嵐河谷-sheet（待出圖） | 沿著狼嚎往深處走：獸骨插入約 1 秒（地上散落被… |
-| EP01-S04-09 | 7 | 參考圖 | 聞人澈-sheet、江祈璟-sheet、青嵐河谷-sheet（待出圖） | 聞人澈看著齊衡烈… |
-| EP01-S04-10 | 4 | 參考圖 | 阿黎-sheet（待出圖）、沈昭寧-sheet（待出圖）、青嵐河谷-sheet（待出圖） | 阿黎張嘴要頂回去；沈昭寧的劍鞘橫到她面前（沒有碰… |
+| EP01-S04-08 | 8 | 參考圖 | 聞人澈-sheet、齊衡烈-sheet、青嵐河谷-深處-sheet（待出圖） | 沿著狼嚎往深處走：獸骨插入約 1 秒（地上散落被… |
+| EP01-S04-09 | 7 | 參考圖 | 聞人澈-sheet、江祈璟-sheet、青嵐河谷-深處-sheet（待出圖） | 聞人澈看著齊衡烈… |
+| EP01-S04-10 | 4 | 參考圖 | 阿黎-sheet（待出圖）、沈昭寧-sheet（待出圖）、青嵐河谷-深處-sheet（待出圖） | 阿黎張嘴要頂回去；沈昭寧的劍鞘橫到她面前（沒有碰… |
 | EP01-S04-11 | 9 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S04-11.png` | 異化青牙狼從骨堆後走出，一邊走一邊甩頭… |
 | EP01-S04-12 | 4 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S04-12.png` | 第二次撲擊，齊衡烈側身讓開，狼爪果然追著他拐了個… |
 | EP01-S04-13 | 4 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S04-13.png` | 厲若楓在岩石上三箭連發，箭射向裂狼… |
-| EP01-S04-14 | 7 | 參考圖 | 江祈璟-sheet、玩家-sheet（机遙）、青嵐河谷-sheet（待出圖） | 江祈璟看著机遙的左側… |
+| EP01-S04-14 | 7 | 參考圖 | 江祈璟-sheet、玩家-sheet（机遙）、青嵐河谷-深處-sheet（待出圖） | 江祈璟看著机遙的左側… |
 | EP01-S04-15 | 7 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S04-15.png` | 沈昭寧從机遙身邊走過，看都沒看他… |
-| EP01-S04-16 | 8 | 參考圖 | 江祈璟-sheet、玩家-sheet（机遙）、聞人澈-sheet、青嵐河谷-sheet（待出圖） | 江祈璟走過來，低頭看了一眼裂狼的傷口… |
+| EP01-S04-16 | 8 | 參考圖 | 江祈璟-sheet、玩家-sheet（机遙）、聞人澈-sheet、青嵐河谷-深處-sheet（待出圖） | 江祈璟走過來，低頭看了一眼裂狼的傷口… |
 | EP01-S04-17 | 9 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S04-17.png` | 半透明的靈核裡，光像心跳一樣一下、一下地亮… |
-| EP01-S04-18 | 5 | 參考圖 | 聞人澈-sheet、玩家-sheet（机遙）、青嵐河谷-sheet（待出圖） | 聞人澈望著上游的森林… |
+| EP01-S04-18 | 5 | 參考圖 | 聞人澈-sheet、玩家-sheet（机遙）、青嵐河谷-深處-sheet（待出圖） | 聞人澈望著上游的森林… |
 | EP01-S05-01 | 8 | 參考圖 | 玩家-sheet（机遙）、蕭曜霖-sheet、院內測定室-sheet（待出圖） | 院內測定室：小石室中央是刻滿陣紋的石台，台上立著… |
 | EP01-S05-02 | 11 | 參考圖 | 蕭曜霖-sheet、玩家-sheet（机遙）、院內測定室-sheet（待出圖） | 蕭曜霖看著机遙… |
 | EP01-S05-03 | 8 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S05-03.png` | 石台陣紋同時亮起，靈光從四周收束湧向机遙；他咬緊… |
@@ -81,22 +81,22 @@
 | EP01-S07-10 | 7 | 參考圖 | 玩家-sheet（机遙）、聞人澈-sheet、陣眼遺跡-sheet | 机遙撐地站起，又往晶體走了一步；聞人澈的短杖橫進… |
 | EP01-S07-11 | 8 | 參考圖 | 聞人澈-sheet、玩家-sheet（机遙）、陣眼遺跡-sheet | 聞人澈看著他，第一次很硬… |
 | EP01-S08-01 | 11 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-01.png` | 林梢上空透出暗紅裂光，地面微微震動；異化妖獸從霧… |
-| EP01-S08-02 | 4 | 參考圖 | 厲若楓-sheet（女版）、古林峽谷三陣點-sheet（待出圖） | 厲若楓的弓已經拉開一半；霧的深處，兩點暗紅的光… |
+| EP01-S08-02 | 4 | 參考圖 | 厲若楓-sheet（女版）、古林峽谷三陣點-②戰鬥版-sheet（待出圖） | 厲若楓的弓已經拉開一半；霧的深處，兩點暗紅的光… |
 | EP01-S08-03 | 4 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-03.png` | 霧散開一條路，赤瞳妖將現身：高大，鱗甲像殼，雙眼… |
-| EP01-S08-04 | 7 | 參考圖 | 齊衡烈-sheet、郁岑燁-sheet、厲若楓-sheet（女版）、古林峽谷三陣點-sheet（待出圖） | 齊衡烈握刀的手開始抖；他低頭看了一眼，用另一隻手… |
-| EP01-S08-05 | 4 | 參考圖 | 聞人澈-sheet、江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet（待出圖） | 紅光掃過聞人澈、江祈璟的臉… |
+| EP01-S08-04 | 7 | 參考圖 | 齊衡烈-sheet、郁岑燁-sheet、厲若楓-sheet（女版）、古林峽谷三陣點-②戰鬥版-sheet（待出圖） | 齊衡烈握刀的手開始抖；他低頭看了一眼，用另一隻手… |
+| EP01-S08-05 | 4 | 參考圖 | 聞人澈-sheet、江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-②戰鬥版-sheet（待出圖） | 紅光掃過聞人澈、江祈璟的臉… |
 | EP01-S08-06 | 12 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-06.png` | 妖將低頭看著机遙，聲音低沉，停頓很長，嘴幾乎不動… |
 | EP01-S08-07 | 5 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-07.png` | 三個陣點同時失控，暗紅光柱沖天，紅霧被捲起… |
 | EP01-S08-08 | 8 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-08.png` | 紅霧被光柱捲起朝眾人壓過來；赤瞳妖將往前踏了一步… |
 | EP01-S08-09 | 5 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-09.png` | 厲若楓三箭連發，箭簇打在妖將的外殼上，一支、兩支… |
 | EP01-S08-10 | 8 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-10.png` | 聞人澈短杖點地，法陣張開（法陣只有雲紋與星點連線… |
-| EP01-S08-11 | 12 | 參考圖 | 江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet（待出圖） | 江祈璟走到机遙旁邊，槍尖指向左邊的陣點… |
+| EP01-S08-11 | 12 | 參考圖 | 江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-③紅光柱-sheet（待出圖） | 江祈璟走到机遙旁邊，槍尖指向左邊的陣點… |
 | EP01-S08-12 | 12 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-12.png` | 机遙握緊刀… |
-| EP01-S08-13 | 6 | 參考圖 | 郁岑燁-sheet、齊衡烈-sheet、古林峽谷三陣點-sheet（待出圖） | 郁岑燁轉頭吼… |
+| EP01-S08-13 | 6 | 參考圖 | 郁岑燁-sheet、齊衡烈-sheet、古林峽谷三陣點-③紅光柱-sheet（待出圖） | 郁岑燁轉頭吼… |
 | EP01-S08-14 | 11 | 首幀 | 關鍵幀 `production/series/EP01/keyframes/EP01-S08-14.png` | 赤瞳妖將突然收手，垂下手臂… |
-| EP01-S08-15 | 9 | 參考圖 | 齊衡烈-sheet、郁岑燁-sheet、古林峽谷三陣點-sheet（待出圖） | 所有人站在原地，好一陣子沒有人說話；齊衡烈的刀還… |
-| EP01-S08-16 | 4 | 參考圖 | 聞人澈-無藥袋-sheet（待出圖）、厲若楓-sheet（女版）、古林峽谷三陣點-sheet（待出圖） | 聞人澈拄著短杖喘氣… |
-| EP01-S08-17 | 10 | 參考圖 | 江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet（待出圖） | 江祈璟收槍，沒有看机遙… |
+| EP01-S08-15 | 9 | 參考圖 | 齊衡烈-sheet、郁岑燁-sheet、古林峽谷三陣點-②戰鬥版-sheet（待出圖） | 所有人站在原地，好一陣子沒有人說話；齊衡烈的刀還… |
+| EP01-S08-16 | 4 | 參考圖 | 聞人澈-無藥袋-sheet（待出圖）、厲若楓-sheet（女版）、古林峽谷三陣點-②戰鬥版-sheet（待出圖） | 聞人澈拄著短杖喘氣… |
+| EP01-S08-17 | 10 | 參考圖 | 江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-②戰鬥版-sheet（待出圖） | 江祈璟收槍，沒有看机遙… |
 | EP01-S09-01 | 9 | 參考圖 | 阿黎-sheet（待出圖）、古林林外-sheet（待出圖） | 夕陽；隊伍撤到林外，其他巡查小隊陸續從林子裡出來… |
 | EP01-S09-02 | 8 | 參考圖 | 阿黎-sheet（待出圖）、玩家-sheet（机遙）、古林林外-sheet（待出圖） | 阿黎轉回來，看著机遙… |
 | EP01-S09-03 | 12 | 參考圖 | 玩家-sheet（机遙）、聞人澈-無藥袋-sheet（待出圖）、江祈璟-sheet、古林林外-sheet（待出圖） | 廣角：三人背對鏡頭仰頭，遠處古林上空有一道細小的… |
@@ -146,7 +146,7 @@
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S01-01.png`）**
 
 ```text
-Reference images: 青嵐古林-sheet
+Reference images: 青嵐古林-夜-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -178,7 +178,7 @@ LAYOUT (must follow): no named characters; 站位（以第 0 秒這一瞬間為�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S01-02.png`）**
 
 ```text
-Reference images: 青嵐古林-sheet
+Reference images: 青嵐古林-夜-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -211,7 +211,7 @@ LAYOUT (must follow): no named characters; 站位（以第 0 秒這一瞬間為�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S01-03.png`）**
 
 ```text
-Reference images: 青嵐古林-sheet
+Reference images: 青嵐古林-夜-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -1008,7 +1008,7 @@ LAYOUT (must follow): exactly 3 named character(s): 江祈璟、沈昭寧、阿�
 
 ### EP01-S04-08（8 秒）
 
-**上傳：** 聞人澈-sheet、齊衡烈-sheet、青嵐河谷-sheet（待出圖）
+**上傳：** 聞人澈-sheet、齊衡烈-sheet、青嵐河谷-深處-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -1028,7 +1028,7 @@ LAYOUT (must follow): exactly 3 named character(s): 江祈璟、沈昭寧、阿�
 
 ### EP01-S04-09（7 秒）
 
-**上傳：** 聞人澈-sheet、江祈璟-sheet、青嵐河谷-sheet（待出圖）
+**上傳：** 聞人澈-sheet、江祈璟-sheet、青嵐河谷-深處-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -1047,7 +1047,7 @@ LAYOUT (must follow): exactly 3 named character(s): 江祈璟、沈昭寧、阿�
 
 ### EP01-S04-10（4 秒）
 
-**上傳：** 阿黎-sheet（待出圖）、沈昭寧-sheet（待出圖）、青嵐河谷-sheet（待出圖）
+**上傳：** 阿黎-sheet（待出圖）、沈昭寧-sheet（待出圖）、青嵐河谷-深處-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -1070,7 +1070,7 @@ LAYOUT (must follow): exactly 3 named character(s): 江祈璟、沈昭寧、阿�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S04-11.png`）**
 
 ```text
-Reference images: 齊衡烈-sheet、玩家-sheet（机遙）、江祈璟-sheet、異化青牙狼-sheet、青嵐河谷-sheet
+Reference images: 齊衡烈-sheet、玩家-sheet（机遙）、江祈璟-sheet、異化青牙狼-sheet、青嵐河谷-深處-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -1107,7 +1107,7 @@ LAYOUT (must follow): exactly 3 named character(s): 齊衡烈、机遙、江祈�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S04-12.png`）**
 
 ```text
-Reference images: 齊衡烈-sheet、郁岑燁-sheet、沈昭寧-sheet、異化青牙狼-sheet、青嵐河谷-sheet
+Reference images: 齊衡烈-sheet、郁岑燁-sheet、沈昭寧-sheet、異化青牙狼-sheet、青嵐河谷-深處-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -1142,7 +1142,7 @@ LAYOUT (must follow): exactly 3 named character(s): 齊衡烈、郁岑燁、沈�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S04-13.png`）**
 
 ```text
-Reference images: 厲若楓-sheet（女版）、聞人澈-sheet、異化青牙狼-sheet、青嵐河谷-sheet
+Reference images: 厲若楓-sheet（女版）、聞人澈-sheet、異化青牙狼-sheet、青嵐河谷-深處-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -1171,7 +1171,7 @@ LAYOUT (must follow): exactly 2 named character(s): 厲若楓、聞人澈; creat
 
 ### EP01-S04-14（7 秒）
 
-**上傳：** 江祈璟-sheet、玩家-sheet（机遙）、青嵐河谷-sheet（待出圖）
+**上傳：** 江祈璟-sheet、玩家-sheet（机遙）、青嵐河谷-深處-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -1196,7 +1196,7 @@ LAYOUT (must follow): exactly 2 named character(s): 厲若楓、聞人澈; creat
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S04-15.png`）**
 
 ```text
-Reference images: 沈昭寧-sheet、玩家-sheet（机遙）、異化青牙狼-sheet、青嵐河谷-sheet
+Reference images: 沈昭寧-sheet、玩家-sheet（机遙）、異化青牙狼-sheet、青嵐河谷-深處-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -1226,7 +1226,7 @@ LAYOUT (must follow): exactly 2 named character(s): 沈昭寧、机遙; creature
 
 ### EP01-S04-16（8 秒）
 
-**上傳：** 江祈璟-sheet、玩家-sheet（机遙）、聞人澈-sheet、青嵐河谷-sheet（待出圖）
+**上傳：** 江祈璟-sheet、玩家-sheet（机遙）、聞人澈-sheet、青嵐河谷-深處-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -1253,7 +1253,7 @@ LAYOUT (must follow): exactly 2 named character(s): 沈昭寧、机遙; creature
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S04-17.png`）**
 
 ```text
-Reference images: 聞人澈-sheet、玩家-sheet（机遙）、青嵐河谷-sheet
+Reference images: 聞人澈-sheet、玩家-sheet（机遙）、青嵐河谷-深處-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -1285,7 +1285,7 @@ LAYOUT (must follow): exactly 2 named character(s): 聞人澈、机遙; 站位�
 
 ### EP01-S04-18（5 秒）
 
-**上傳：** 聞人澈-sheet、玩家-sheet（机遙）、青嵐河谷-sheet（待出圖）
+**上傳：** 聞人澈-sheet、玩家-sheet（机遙）、青嵐河谷-深處-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -1352,7 +1352,7 @@ LAYOUT (must follow): exactly 2 named character(s): 聞人澈、机遙; 站位�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S05-03.png`）**
 
 ```text
-Reference images: 玩家-sheet（机遙）、蕭曜霖-sheet、院內測定室-sheet
+Reference images: 玩家-sheet（机遙）、蕭曜霖-sheet、院內測定室-陣紋亮-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -1486,7 +1486,7 @@ LAYOUT (must follow): exactly 2 named character(s): 机遙、蕭曜霖; 站位�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S06-04.png`）**
 
 ```text
-Reference images: 玩家-sheet（机遙）、阿黎-sheet、青嵐古林入口-sheet
+Reference images: 玩家-sheet（机遙）、阿黎-sheet、青嵐古林入口-障壁讓開-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -1968,7 +1968,7 @@ LAYOUT (must follow): no named characters; 站位（以第 0 秒這一瞬間為�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-01.png`）**
 
 ```text
-Reference images: 齊衡烈-sheet、江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet
+Reference images: 齊衡烈-sheet、江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-②戰鬥版-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2001,7 +2001,7 @@ LAYOUT (must follow): exactly 3 named character(s): 齊衡烈、江祈璟、机�
 
 ### EP01-S08-02（4 秒）
 
-**上傳：** 厲若楓-sheet（女版）、古林峽谷三陣點-sheet（待出圖）
+**上傳：** 厲若楓-sheet（女版）、古林峽谷三陣點-②戰鬥版-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -2024,7 +2024,7 @@ LAYOUT (must follow): exactly 3 named character(s): 齊衡烈、江祈璟、机�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-03.png`）**
 
 ```text
-Reference images: 赤瞳妖將-sheet、古林峽谷三陣點-sheet
+Reference images: 赤瞳妖將-sheet、古林峽谷三陣點-②戰鬥版-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2051,7 +2051,7 @@ LAYOUT (must follow): exactly 1 named character(s): 赤瞳妖將; 站位（以�
 
 ### EP01-S08-04（7 秒）
 
-**上傳：** 齊衡烈-sheet、郁岑燁-sheet、厲若楓-sheet（女版）、古林峽谷三陣點-sheet（待出圖）
+**上傳：** 齊衡烈-sheet、郁岑燁-sheet、厲若楓-sheet（女版）、古林峽谷三陣點-②戰鬥版-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -2072,7 +2072,7 @@ LAYOUT (must follow): exactly 1 named character(s): 赤瞳妖將; 站位（以�
 
 ### EP01-S08-05（4 秒）
 
-**上傳：** 聞人澈-sheet、江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet（待出圖）
+**上傳：** 聞人澈-sheet、江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-②戰鬥版-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -2098,7 +2098,7 @@ LAYOUT (must follow): exactly 1 named character(s): 赤瞳妖將; 站位（以�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-06.png`）**
 
 ```text
-Reference images: 赤瞳妖將-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet
+Reference images: 赤瞳妖將-sheet、玩家-sheet（机遙）、古林峽谷三陣點-②戰鬥版-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2133,7 +2133,7 @@ LAYOUT (must follow): exactly 2 named character(s): 赤瞳妖將、机遙; 站�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-07.png`）**
 
 ```text
-Reference images: 聞人澈-sheet、古林峽谷三陣點-sheet
+Reference images: 聞人澈-sheet、古林峽谷三陣點-③紅光柱-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2166,7 +2166,7 @@ LAYOUT (must follow): exactly 1 named character(s): 聞人澈; 站位（以第 0
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-08.png`）**
 
 ```text
-Reference images: 齊衡烈-sheet、赤瞳妖將-sheet、古林峽谷三陣點-sheet
+Reference images: 齊衡烈-sheet、赤瞳妖將-sheet、古林峽谷三陣點-③紅光柱-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2203,7 +2203,7 @@ LAYOUT (must follow): exactly 2 named character(s): 齊衡烈、赤瞳妖將; �
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-09.png`）**
 
 ```text
-Reference images: 厲若楓-sheet（女版）、赤瞳妖將-sheet、古林峽谷三陣點-sheet
+Reference images: 厲若楓-sheet（女版）、赤瞳妖將-sheet、古林峽谷三陣點-②戰鬥版-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2237,7 +2237,7 @@ LAYOUT (must follow): exactly 2 named character(s): 厲若楓、赤瞳妖將; �
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-10.png`）**
 
 ```text
-Reference images: 聞人澈-sheet、古林峽谷三陣點-sheet
+Reference images: 聞人澈-sheet、古林峽谷三陣點-②戰鬥版-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2266,7 +2266,7 @@ LAYOUT (must follow): exactly 1 named character(s): 聞人澈; 站位（以第 0
 
 ### EP01-S08-11（12 秒）
 
-**上傳：** 江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet（待出圖）
+**上傳：** 江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-③紅光柱-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -2292,7 +2292,7 @@ LAYOUT (must follow): exactly 1 named character(s): 聞人澈; 站位（以第 0
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-12.png`）**
 
 ```text
-Reference images: 玩家-sheet（机遙）、江祈璟-sheet、赤瞳妖將-sheet、古林峽谷三陣點-sheet
+Reference images: 玩家-sheet（机遙）、江祈璟-sheet、赤瞳妖將-sheet、古林峽谷三陣點-③紅光柱-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2326,7 +2326,7 @@ LAYOUT (must follow): exactly 3 named character(s): 机遙、江祈璟、赤瞳�
 
 ### EP01-S08-13（6 秒）
 
-**上傳：** 郁岑燁-sheet、齊衡烈-sheet、古林峽谷三陣點-sheet（待出圖）
+**上傳：** 郁岑燁-sheet、齊衡烈-sheet、古林峽谷三陣點-③紅光柱-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -2350,7 +2350,7 @@ LAYOUT (must follow): exactly 3 named character(s): 机遙、江祈璟、赤瞳�
 **關鍵幀（先用 Gemini 出圖，存成 `production/series/EP01/keyframes/EP01-S08-14.png`）**
 
 ```text
-Reference images: 赤瞳妖將-sheet、郁岑燁-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet
+Reference images: 赤瞳妖將-sheet、郁岑燁-sheet、玩家-sheet（机遙）、古林峽谷三陣點-②戰鬥版-sheet
 
 Semi-realistic 3D Chinese animation (guoman) style, cinematic lighting, horizontal 16:9 single full-bleed frame, no text, no subtitles, no watermark, no borders. Every character must match their reference sheet exactly (face, hair, costume, weapon).
 
@@ -2383,7 +2383,7 @@ LAYOUT (must follow): exactly 3 named character(s): 赤瞳妖將、郁岑燁、�
 
 ### EP01-S08-15（9 秒）
 
-**上傳：** 齊衡烈-sheet、郁岑燁-sheet、古林峽谷三陣點-sheet（待出圖）
+**上傳：** 齊衡烈-sheet、郁岑燁-sheet、古林峽谷三陣點-②戰鬥版-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -2403,7 +2403,7 @@ LAYOUT (must follow): exactly 3 named character(s): 赤瞳妖將、郁岑燁、�
 
 ### EP01-S08-16（4 秒）
 
-**上傳：** 聞人澈-無藥袋-sheet（待出圖）、厲若楓-sheet（女版）、古林峽谷三陣點-sheet（待出圖）
+**上傳：** 聞人澈-無藥袋-sheet（待出圖）、厲若楓-sheet（女版）、古林峽谷三陣點-②戰鬥版-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。
@@ -2421,7 +2421,7 @@ LAYOUT (must follow): exactly 3 named character(s): 赤瞳妖將、郁岑燁、�
 
 ### EP01-S08-17（10 秒）
 
-**上傳：** 江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-sheet（待出圖）
+**上傳：** 江祈璟-sheet、玩家-sheet（机遙）、古林峽谷三陣點-②戰鬥版-sheet（待出圖）
 
 ```text
 【畫面】橫式16:9，3D國漫動畫（半寫實、精緻光影），畫面中不要出現任何文字、字幕或浮水印。

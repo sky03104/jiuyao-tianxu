@@ -261,6 +261,12 @@ def clip_prompt(c):
     return "\n".join(L)
 
 
+def loc_sheet(c):
+    """這支片段該上傳的場景設定圖：場景有 variants（夜、戰鬥版…）且 usedBy 含這支，就用那張。"""
+    loc = LOC[c["loc"]]
+    return next((v for v in loc.get("variants", []) if c["id"] in v["usedBy"]), loc)
+
+
 def uploads(c):
     if c["mode"] == "firstframe":
         return [f"關鍵幀 `production/series/{c['id'].split('-')[0]}/keyframes/{c['id']}.png`"]
@@ -268,14 +274,14 @@ def uploads(c):
     for k in c.get("chars", []):
         ch = CH[k]
         out.append(ch["label"] + ("" if ch.get("sheet") else "（待出圖）"))
-    loc = LOC[c["loc"]]
+    loc = loc_sheet(c)
     out.append(loc["label"] + ("" if loc.get("sheet") else "（待出圖）"))
     return out
 
 
 def keyframe_prompt(c):
     crs = CR_USE.get(c["id"], [])
-    refs = [CH[k]["label"] for k in c.get("chars", [])] + [CR[k]["label"] for k in crs] + [LOC[c["loc"]]["label"]]
+    refs = [CH[k]["label"] for k in c.get("chars", [])] + [CR[k]["label"] for k in crs] + [loc_sheet(c)["label"]]
     names = [CH[k]["name"] for k in c.get("chars", [])]
     layout = ("\n\nLAYOUT (must follow): " + (f"exactly {len(names)} named character(s): " + "、".join(names) if names else "no named characters") +
               (("; creatures: " + "、".join(CR[k]["name"] for k in crs)) if crs else "") + f"; 站位（以第 0 秒這一瞬間為準）：{c['staging']}" +
@@ -323,7 +329,7 @@ def episodes():
 
 def assets():
     need = {}
-    for ep in episodes():
+    for ep in sorted(episodes(), key=lambda e: not e.startswith("EP")):  # 正片先算，片頭片尾排後面，「第一次用到」才對
         for c in json.load(open(clips_path(ep), encoding="utf-8"))["clips"]:
             for k in c.get("chars", []) + [c.get("loc")] + CR_USE.get(c["id"], []):
                 e = CH.get(k) or LOC.get(k) or CR.get(k)
