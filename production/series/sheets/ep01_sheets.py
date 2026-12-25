@@ -86,11 +86,11 @@ JOBS = [
               "white cross-collar sword robe with fine silver cloud-line embroidery along the collar, cuffs and hem, long narrow "
               "sleeves gathered at the wrist, a pale silver-grey sash with a small antique bronze and jade academy badge, white "
               "trousers and soft white-grey boots; ONE long, slender, straight double-edged sword (jian) in a plain white-lacquered "
-              "scabbard with silver fittings, held upright in the crook of her LEFT arm; right hand relaxed and empty",
+              "scabbard with silver fittings — dark one-hand grip directly touching a small, flat, wing-shaped silver guard (never a round disc), scabbard perfectly straight — held upright in the crook of her LEFT arm; right hand relaxed and empty",
               ["the slender straight sword half drawn from its white-lacquered scabbard", "the silver cloud-line embroidery on the cuff",
                "the half-up hair with the plain silver hairpin seen from behind", "the pale sash with the small bronze and jade badge"],
               "white, silver and ink-black palette, cool clear light",
-              "red or dark costume, ponytail, smile, curved sabre, broad blade, two swords, bridal or palace dress, bare shoulders, "
+              "red or dark costume, ponytail, smile, curved sabre, broad blade, two swords, katana, round disc guard, curved scabbard, extra-long two-hand grip, bridal or palace dress, bare shoulders, "
               "long trailing sleeves, crown, veil, armour"),
          batch=1, use="第 3、4、9 場，全系列 154 支", check=["白底銀紋，不是全素白也不是藍", "劍細長、筆直、只有一把", "墨黑長髮半束（不是馬尾）",
                                                 "神情驕傲，不笑"]),
