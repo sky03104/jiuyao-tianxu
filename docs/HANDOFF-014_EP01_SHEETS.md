@@ -3,7 +3,40 @@
 > 由 `production/series/sheets/ep01_sheets.py` 產生，**不要手改**。共 25 張：18 張新圖、7 張改圖。
 > 執行者：咖哩出圖，出完傳回 Claude 驗圖。通過才拿來當後面的參考。
 
-# 怎麼做
+# 給 GPT 的指示（先讀這節）
+
+你正在協助《九曜：天墟》動畫出設定圖。請照下面做：
+
+1. 使用者說編號（例如「做 C12」「做 C13」），你就找到那一節，**一次只做那一張**。
+2. 該節灰底區塊是完整的生圖提示詞，**原文照用，不要翻譯、縮寫或自行增減**。
+3. 「上傳」欄的圖是參考圖，生圖前一定要先看到它。打不開連結就請使用者把那張圖貼進對話，不要憑空畫。
+4. 同一編號如果出現在「待修圖」，先做「待修圖」的改圖，不要重做新圖。
+5. 出圖後對照「檢查」欄自己看一遍，不符合就直說哪裡不符。
+6. 圖上不要有任何文字、編號、浮水印。
+
+# 待修圖（優先做）
+
+## 修 C12 沈昭寧
+
+- **原因：** 人物通過；劍（握把和劍格間多一截白鞘、圓盤劍格像日本刀）和袖子（正面收口、側面敞口）前後不一致
+- **上傳：** [C12_沈昭寧-sheet_try1.png](https://raw.githubusercontent.com/sky03104/jiuyao-tianxu/claude/blissful-cori-jllluh/production/series/sheets/_rejected/C12_%E6%B2%88%E6%98%AD%E5%AF%A7-sheet_try1.png)（在原本的對話裡改就不用再附）
+- **存成：** `production/series/sheets/characters/C12_沈昭寧-sheet.png`
+- **檢查：** 白底銀紋，不是全素白也不是藍；劍細長、筆直、只有一把；墨黑長髮半束（不是馬尾）；神情驕傲，不笑；三個全身圖的劍和袖子完全一樣
+
+```text
+Reference images:
+Image 1: the sheet to edit.
+
+Edit Image 1. Keep it exactly as it is — same face, hair, earrings, robe colour, embroidery, sash, poses, panel layout, canvas ratio and rendering style. Fix ONLY these two things:
+
+1. THE SWORD. In the front, side and back full-body views and in the close-up, it must be the SAME Chinese straight sword (jian): a dark-blue wrapped one-hand grip with a silver pommel, the grip DIRECTLY touching a small, flat, wing-shaped silver guard, and right below the guard the mouth of a perfectly straight white-lacquered scabbard with silver fittings. Remove the extra white section between the grip and the guard. No round disc guard, no katana look, no curve in the scabbard, no extra-long two-hand grip. The close-up shows the same sword half drawn, with a straight, narrow, double-edged blade.
+
+2. THE SLEEVES. In all three full-body views, BOTH arms have the same sleeves: long, slim sleeves gathered into a fitted white cuff at the wrist, with the silver cloud embroidery on the cuff. No wide open bell sleeves. The sleeve close-up shows this same fitted cuff.
+
+Change nothing else. No text, no letters, no labels, no watermark.
+```
+
+# 怎麼做（咖哩看）
 
 1. **一張開一個新對話**，只附「上傳」那一欄的圖，貼上整段提示詞。多附參考圖會照抄別的角色（聞人澈第 1 次就是這樣失敗）。
 2. **角色用 ChatGPT**；場景用 ChatGPT 或 Gemini Pro 都可以。
