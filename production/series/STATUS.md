@@ -149,7 +149,7 @@
 - [x] 給咖哩的總結（`production/series/SUMMARY_FOR_CURRY.md`，2026-11-05）
 
 ## 階段 6：EP01 製作
-- 🔄 設定圖：EP01 缺 18 項，連日夜／戰鬥等版本共 25 張（18 新圖、7 改圖），提示詞在 `docs/HANDOFF-014_EP01_SHEETS.md`（由 `production/series/sheets/ep01_sheets.py` 產生）。出圖 0/25，等咖哩出圖後驗圖；通過的存 `production/series/sheets/`，並把 registry 的 `sheet`（或 `variants` 的 `sheet`）填上路徑。
+- 🔄 設定圖：EP01 缺 18 項，連日夜／戰鬥等版本共 25 張（18 新圖、7 改圖），提示詞在 `docs/HANDOFF-014_EP01_SHEETS.md`（由 `production/series/sheets/ep01_sheets.py` 產生）。出圖通過 0/25（C12 第 1 次小修中；紀錄見 `production/series/sheets/README.md`）；通過的存 `production/series/sheets/`，並把 registry 的 `sheet`（或 `variants` 的 `sheet`）填上路徑。
 - registry 的場景可帶 `variants`：同一場景的夜版、戰鬥版等，`usedBy` 列出的片段會自動改用那張（2026-12-25）。
 - ⬜ 關鍵幀、⬜ 片段生成、⬜ 配音（EP01 約 211 句新配）、⬜ 剪輯
 

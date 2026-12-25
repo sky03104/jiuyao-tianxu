@@ -86,11 +86,11 @@ JOBS = [
               "white cross-collar sword robe with fine silver cloud-line embroidery along the collar, cuffs and hem, long narrow "
               "sleeves gathered at the wrist, a pale silver-grey sash with a small antique bronze and jade academy badge, white "
               "trousers and soft white-grey boots; ONE long, slender, straight double-edged sword (jian) in a plain white-lacquered "
-              "scabbard with silver fittings, held upright in the crook of her LEFT arm; right hand relaxed and empty",
+              "scabbard with silver fittings — dark one-hand grip directly touching a small, flat, wing-shaped silver guard (never a round disc), scabbard perfectly straight — held upright in the crook of her LEFT arm; right hand relaxed and empty",
               ["the slender straight sword half drawn from its white-lacquered scabbard", "the silver cloud-line embroidery on the cuff",
                "the half-up hair with the plain silver hairpin seen from behind", "the pale sash with the small bronze and jade badge"],
               "white, silver and ink-black palette, cool clear light",
-              "red or dark costume, ponytail, smile, curved sabre, broad blade, two swords, bridal or palace dress, bare shoulders, "
+              "red or dark costume, ponytail, smile, curved sabre, broad blade, two swords, katana, round disc guard, curved scabbard, extra-long two-hand grip, bridal or palace dress, bare shoulders, "
               "long trailing sleeves, crown, veil, armour"),
          batch=1, use="第 3、4、9 場，全系列 154 支", check=["白底銀紋，不是全素白也不是藍", "劍細長、筆直、只有一把", "墨黑長髮半束（不是馬尾）",
                                                 "神情驕傲，不笑"]),
@@ -347,6 +347,29 @@ JOBS = [
          batch=3, use="第 13 場、片頭片尾，全系列 18 支", check=["招牌布幌全部空白", "天空佔上半部、乾淨沒有裂痕", "是平民街道，不是宮殿"]),
 ]
 
+# 驗圖後要小修的圖：修好、驗過就從這裡刪掉。src 是要改的那張（已存 _rejected/）。
+BRANCH_RAW = "https://raw.githubusercontent.com/sky03104/jiuyao-tianxu/claude/blissful-cori-jllluh/"
+FIXES = [
+    dict(key="C12", src=f"{OUT}/_rejected/C12_沈昭寧-sheet_try1.png",
+         why="人物通過；劍（握把和劍格間多一截白鞘、圓盤劍格像日本刀）和袖子（正面收口、側面敞口）前後不一致",
+         text="""Edit Image 1. Keep it exactly as it is — same face, hair, earrings, robe colour, embroidery, sash, poses, panel layout, canvas ratio and rendering style. Fix ONLY these two things:
+
+1. THE SWORD. In the front, side and back full-body views and in the close-up, it must be the SAME Chinese straight sword (jian): a dark-blue wrapped one-hand grip with a silver pommel, the grip DIRECTLY touching a small, flat, wing-shaped silver guard, and right below the guard the mouth of a perfectly straight white-lacquered scabbard with silver fittings. Remove the extra white section between the grip and the guard. No round disc guard, no katana look, no curve in the scabbard, no extra-long two-hand grip. The close-up shows the same sword half drawn, with a straight, narrow, double-edged blade.
+
+2. THE SLEEVES. In all three full-body views, BOTH arms have the same sleeves: long, slim sleeves gathered into a fitted white cuff at the wrist, with the silver cloud embroidery on the cuff. No wide open bell sleeves. The sleeve close-up shows this same fitted cuff.
+
+Change nothing else. No text, no letters, no labels, no watermark."""),
+]
+GPT_RULES = [
+    "# 給 GPT 的指示（先讀這節）", "",
+    "你正在協助《九曜：天墟》動畫出設定圖。請照下面做：", "",
+    "1. 使用者說編號（例如「做 C12」「做 C13」），你就找到那一節，**一次只做那一張**。",
+    "2. 該節灰底區塊是完整的生圖提示詞，**原文照用，不要翻譯、縮寫或自行增減**。",
+    "3. 「上傳」欄的圖是參考圖，生圖前一定要先看到它。打不開連結就請使用者把那張圖貼進對話，不要憑空畫。",
+    "4. 同一編號如果出現在「待修圖」，先做「待修圖」的改圖，不要重做新圖。",
+    "5. 出圖後對照「檢查」欄自己看一遍，不符合就直說哪裡不符。",
+    "6. 圖上不要有任何文字、編號、浮水印。", ""]
+
 BY = {j["key"]: j for j in JOBS}
 FNAME = {j["key"]: f"{OUT}/{j['kind']}/{j['key']}_{j['name'].split('（')[0].split(' ')[0]}-sheet.png" for j in JOBS}
 BATCH = {1: "第一批：角色與怪物（6 張）", 2: "第二批：古林與河谷", 3: "第三批：天玄院與青嵐城"}
@@ -376,6 +399,20 @@ def section(n, j):
             "```text", "Reference images:\n" + "\n".join(lines) + "\n\n" + j["body"], "```", ""]
 
 
+def fix_sections():
+    L = ["# 待修圖（優先做）", ""]
+    if not FIXES:
+        return L + ["目前沒有。", ""]
+    for f in FIXES:
+        j = BY[f["key"]]
+        assert os.path.exists(os.path.join(REPO, f["src"])), f["src"]
+        L += [f"## 修 {j['key']} {j['name']}", "", f"- **原因：** {f['why']}",
+              f"- **上傳：** [{os.path.basename(f['src'])}]({BRANCH_RAW}{quote(f['src'])})（在原本的對話裡改就不用再附）",
+              f"- **存成：** `{FNAME[f['key']]}`", f"- **檢查：** {'；'.join(j['check'])}；三個全身圖的劍和袖子完全一樣" if f["key"] == "C12"
+              else f"- **檢查：** {'；'.join(j['check'])}", "", "```text", "Reference images:\nImage 1: the sheet to edit.\n\n" + f["text"], "```", ""]
+    return L
+
+
 def main():
     keys = [j["key"] for j in JOBS]
     assert len(keys) == len(set(keys))
@@ -389,7 +426,8 @@ def main():
     L = ["# 《九曜：天墟》HANDOFF-014　EP01 缺的設定圖", "",
          f"> 由 `production/series/sheets/ep01_sheets.py` 產生，**不要手改**。共 {len(JOBS)} 張：{len(JOBS) - n_edit} 張新圖、{n_edit} 張改圖。",
          "> 執行者：咖哩出圖，出完傳回 Claude 驗圖。通過才拿來當後面的參考。", "",
-         "# 怎麼做", "",
+         *GPT_RULES, *fix_sections(),
+         "# 怎麼做（咖哩看）", "",
          "1. **一張開一個新對話**，只附「上傳」那一欄的圖，貼上整段提示詞。多附參考圖會照抄別的角色（聞人澈第 1 次就是這樣失敗）。",
          "2. **角色用 ChatGPT**；場景用 ChatGPT 或 Gemini Pro 都可以。",
          "3. **改圖**要等原圖驗過再做，附的是通過的那一張。",
